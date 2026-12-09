@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.50](https://github.com/zalf-rpm/mas_python_common/compare/v0.1.49...v0.1.50) (2026-12-09)
+
+
+### Features
+
+* MONICA format 2 requests with parameter sets by content hash ([5e8cf3b](https://github.com/zalf-rpm/mas_python_common/commit/5e8cf3bcbbf2f85e17464fb304029124eeeccab5))
+
 ## [0.1.49](https://github.com/zalf-rpm/mas_python_common/compare/v0.1.48...v0.1.49) (2026-09-15)
 
 
